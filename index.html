@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mansi Pandey | Software Engineer & Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background: #020617;
+            color: #f8fafc; 
+            line-height: 1.6;
+        }
+        .glow-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.08) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(168, 85, 247, 0.08) 0%, transparent 40%);
+            z-index: -1;
+        }
+        .glass-card { 
+            background: rgba(255, 255, 255, 0.01); 
+            backdrop-filter: blur(12px); 
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(59, 130, 246, 0.3);
+            transform: translateY(-8px);
+            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.5);
+        }
+        .skill-pill {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.5rem 1.25rem;
+            border-radius: 99px;
+            font-size: 0.825rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .skill-pill:hover { border-color: #60a5fa; color: #60a5fa; background: rgba(59, 130, 246, 0.1); }
+        .text-gradient {
+            background: linear-gradient(to right, #60a5fa, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="glow-bg"></div>
+
+    <header class="max-w-5xl mx-auto text-center pt-32 pb-24 px-6">
+        <div class="relative inline-block mb-10">
+            <div class="absolute inset-0 bg-blue-500/20 blur-3xl rounded-full"></div>
+            <img src="photo.jpg" alt="Mansi Pandey" class="relative w-44 h-44 rounded-full border border-white/10 object-cover shadow-2xl">
+        </div>
+        
+        <h1 class="text-6xl md:text-8xl font-bold mb-6 tracking-tighter uppercase">Mansi Pandey</h1>
+        <p class="text-sm font-bold text-blue-400 tracking-[0.8em] mb-10 uppercase">Software Engineer • AI Tools And ChatGPT expert</p>
+        
+        <div class="max-w-2xl mx-auto mb-12">
+            <p class="text-slate-400 text-xl font-light leading-relaxed">
+                Currently pursuing B.Tech at <span class="text-white">GEHU</span>, A Computer Science student passionate about coding, research and continous learning.
+            </p>
+        </div>
+
+        <div class="flex flex-col md:flex-row justify-center gap-6">
+            <a href="https://www.linkedin.com/in/mansi-pandey-6982a1323" target="_blank" class="px-10 py-4 rounded-full bg-white text-black font-bold hover:bg-blue-500 hover:text-white transition-all duration-300">LinkedIn Profile</a>
+            <a href="https://github.com/mansi-pandey17" target="_blank" class="px-10 py-4 rounded-full bg-white/5 border border-white/10 font-bold hover:bg-white/10 transition-all duration-300">GitHub Portfolio</a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-24 space-y-48">
+        
+        <section>
+            <div class="glass-card rounded-[3rem] overflow-hidden group relative h-[500px]">
+                <img src="btech_batch.jpeg" class="w-full h-full object-cover grayscale-[50%] group-hover:grayscale-0 transition duration-1000" alt="BTech Batch">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#020617] via-[#020617]/20 to-transparent"></div>
+                <div class="absolute bottom-12 left-12 right-12">
+                    <span class="px-4 py-1 rounded-full border border-blue-500/30 text-blue-400 text-xs uppercase tracking-widest mb-4 inline-block">Milestone</span>
+                    <h3 class="text-4xl font-bold mb-4">The Journey: B.Tech 2024–2028</h3>
+                    <p class="text-slate-300 max-w-2xl font-light text-lg">
+                        Surrounded by the ambitious Batch of GEHU, my engineering foundation is built on discipline and curiosity. This environment fosters the collaborative spirit I bring to every technical project.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center max-w-4xl mx-auto">
+            <h2 class="text-xs uppercase tracking-[0.8em] text-blue-500 font-bold mb-8">Professional Toolkit</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="skill-pill">C Language</span>
+                <span class="skill-pill">C++</span>
+                <span class="skill-pill">Java</span>
+                <span class="skill-pill">Python</span>
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">CSS</span>
+                <span class="skill-pill">Javascript</span>
+                <span class="skill-pill">Generative AI</span>
+            </div>
+        </section>
+
+        <section>
+            <div class="text-center mb-16">
+                <h2 class="text-xs uppercase tracking-[0.8em] text-emerald-500 font-bold mb-4">Professional Experience</h2>
+                <h3 class="text-4xl font-bold">Bleep Education Certifications</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-4 rounded-3xl">
+                    <img src="training.jpg" class="rounded-2xl mb-4 w-full aspect-video object-cover" alt="Training">
+                    <h4 class="text-lg font-bold text-center">Technical Training</h4>
+                </div>
+                <div class="glass-card p-4 rounded-3xl">
+                    <img src="internship.jpg" class="rounded-2xl mb-4 w-full aspect-video object-cover" alt="Internship">
+                    <h4 class="text-lg font-bold text-center">Industry Internship</h4>
+                </div>
+                <div class="glass-card p-4 rounded-3xl">
+                    <img src="experience.jpg" class="rounded-2xl mb-4 w-full aspect-video object-cover" alt="Experience">
+                    <h4 class="text-lg font-bold text-center">Work Experience</h4>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="order-2 lg:order-1">
+                <h2 class="text-xs uppercase tracking-[0.8em] text-cyan-400 font-bold mb-6">Future-Ready Mastery</h2>
+                <h3 class="text-4xl font-bold mb-6">AI Tools & Productivity Certification</h3>
+                <p class="text-slate-400 text-lg font-light leading-relaxed mb-6">
+                    In an industry evolving daily, I leverage Generative AI to maintain a 10x productivity edge. Trained by <span class="text-white">Aditya Goenka</span> (IIT Alumnus).
+                </p>
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-sm">
+                    <span>Verified by Be10x (IIT Alumnus Initiative)</span>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2 glass-card p-4 rounded-3xl">
+                <img src="be10x.jpeg" class="rounded-2xl w-full shadow-2xl grayscale hover:grayscale-0 transition duration-700" alt="AI Certificate">
+            </div>
+        </section>
+
+        <section class="space-y-16">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-xs uppercase tracking-[0.8em] text-purple-500 font-bold mb-4">Leadership & Collaboration</h2>
+                <h3 class="text-4xl font-bold leading-tight">Driving Impact Through Teams</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="glass-card p-8 rounded-[2.5rem]">
+                    <h2 class="text-xs uppercase tracking-[0.8em] text-emerald-500 font-bold mb-6">Munera Marketing</h2>
+                    <div class="grid grid-cols-2 gap-3 mb-6">
+                        <img src="MUN.jpg" class="rounded-xl h-40 w-full object-cover" alt="Mansi Lead">
+                        <img src="MUN_TEAM.jpg" class="rounded-xl h-40 w-full object-cover shadow-lg" alt="Munera Team">
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4 italic">Marketing Lead & Strategy</h4>
+                    <p class="text-slate-400 font-light text-sm leading-relaxed">
+                        I spearheaded the brand narrative for the Munera team, managing outreach and strategic positioning.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-[2.5rem]">
+                    <h2 class="text-xs uppercase tracking-[0.8em] text-blue-400 font-bold mb-6">Engineering Squad</h2>
+                    <div class="grid grid-cols-2 gap-3 mb-6">
+                        <img src="hackathon_certificate.jpg" class="rounded-xl h-40 w-full object-cover" alt="Certificate">
+                        <img src="hackathon_teammates.jpg" class="rounded-xl h-40 w-full object-cover shadow-lg" alt="Hackathon Team">
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4 italic">Collaborative Development</h4>
+                    <p class="text-slate-400 font-light text-sm leading-relaxed">
+                        Great engineering is a collective effort. My participation in high-stakes Hackathons has refined my ability to prototype under pressure.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-xs uppercase tracking-[0.8em] text-blue-500 font-bold mb-4">Infrastructure Specialization</h2>
+                <h3 class="text-4xl font-bold mb-6 text-gradient">AWS Cloud Certifications</h3>
+                <p class="text-slate-400 font-light leading-relaxed">
+                    Cloud architecture is the backbone of global software. I have successfully completed four specialized certifications in the <span class="text-white">AWS Ecosystem</span>.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-3 rounded-2xl group"><img src="AWS1.jpg" class="rounded-xl opacity-50 group-hover:opacity-100 transition duration-700" alt="AWS 1"></div>
+                <div class="glass-card p-3 rounded-2xl group"><img src="AWS2.jpg" class="rounded-xl opacity-50 group-hover:opacity-100 transition duration-700" alt="AWS 2"></div>
+                <div class="glass-card p-3 rounded-2xl group"><img src="AWS3.jpg" class="rounded-xl opacity-50 group-hover:opacity-100 transition duration-700" alt="AWS 3"></div>
+                <div class="glass-card p-3 rounded-2xl group"><img src="AWS4.jpg" class="rounded-xl opacity-50 group-hover:opacity-100 transition duration-700" alt="AWS 4"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-24 text-center border-t border-white/5 bg-black/20">
+        <h2 class="text-2xl font-bold mb-8 italic tracking-tight">Evolving at the speed of technology.</h2>
+        <div class="flex justify-center gap-10 mb-12">
+            <a href="mailto:mansipandey@email.com" class="text-slate-500 hover:text-white transition text-xs uppercase tracking-[0.3em]">Email</a>
+            <a href="https://www.linkedin.com/in/mansi-pandey-6982a1323" class="text-slate-500 hover:text-white transition text-xs uppercase tracking-[0.3em]">LinkedIn</a>
+            <a href="https://github.com/mansi-pandey17" class="text-slate-500 hover:text-white transition text-xs uppercase tracking-[0.3em]">GitHub</a>
+        </div>
+        <p class="text-slate-700 font-bold tracking-[0.6em] text-[10px] uppercase mb-2">Mansi Pandey &bull; Portfolio 2026</p>
+    </footer>
+
+</body>
+</html>
